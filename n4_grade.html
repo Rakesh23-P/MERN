@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <script>
+        function grade(){
+            let marks = Number(document.getElementById("num1").value)
+            
+            if(marks >= 95){
+                document.getElementById("result").innerHTML = "gradeA "
+            }
+            else if(marks >= 75){
+                document.getElementById("result").innerHTML = "gradeB "
+            }
+            else if(marks >= 65){
+                document.getElementById("result").innerHTML = "gradeC "
+            }
+            else if(marks >= 55){
+                document.getElementById("result").innerHTML = "gradeD "
+            }
+            else{
+                document.getElementById("result").innerHTML = "Fail "
+            }
+        }
+    </script>
+<body>
+    <input type="number" id="num1">
+    <br><br>
+    <button onclick="grade()">Compare Grade</button>
+    <p id="result"></p>
+</body>
+</html>

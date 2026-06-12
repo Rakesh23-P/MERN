@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <script>
+        function sum(){
+            let a = Number(document.getElementById("num1").value)
+            let b = Number(document.getElementById("num2").value)
+            let addition = a+b
+            document.getElementById("result").innerHTML = "Add ="+addition
+        }
+        function sub(){
+            let a = Number(document.getElementById("num1").value)
+            let b = Number(document.getElementById("num2").value)
+            let subtraction = a-b
+            document.getElementById("result").innerHTML = "Subtraction ="+subtraction
+        }
+        function mul(){
+            let a = Number(document.getElementById("num1").value)
+            let b = Number(document.getElementById("num2").value)
+            let multiplication = a*b
+            document.getElementById("result").innerHTML = "Multiplication ="+multiplication
+        }
+        function div(){
+            let a = Number(document.getElementById("num1").value)
+            let b = Number(document.getElementById("num2").value)
+            let Division = a/b
+            document.getElementById("result").innerHTML = "Division ="+Division
+        }
+        function mod(){
+            let a = Number(document.getElementById("num1").value)
+            let b = Number(document.getElementById("num2").value)
+            let modulus = a%b
+            document.getElementById("result").innerHTML = "Modulus ="+modulus
+        }
+        
+    </script>
+<body>
+    <input type="number" id="num1">
+    <br><br>
+    <input type="number" id="num2">
+    <br><br>
+    <button onclick="sum()">Add the two number</button>
+    <button onclick="sub()">subtract the two number</button>
+    <button onclick="mul()">multiply the two number</button>
+    <button onclick="div()">division the two number</button>
+    <button onclick="mod()">modulus the two number</button>
+    <p id="result"></p>
+</body>
+</html>
